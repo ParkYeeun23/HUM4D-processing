@@ -1,0 +1,9 @@
+numpy
+opencv-python
+torch
+smplx
+trimesh
+pyrender
+tqdm
+PyOpenGL
+PyOpenGL_accelerate
